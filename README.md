@@ -1,1 +1,1 @@
-# namaste-netflix
+# netflix-gpt
